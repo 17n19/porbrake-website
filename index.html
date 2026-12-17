@@ -1,529 +1,216 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="th">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Por Brake - ศูนย์บริการซ่อมรถยนต์และจำหน่ายอะไหล่รถยนต์ครบวงจร บริการรวดเร็ว ราคายุติธรรม" />
-  <title>Por Brake | ซ่อมรถยนต์ & อะไหล่รถ</title>
-  <link rel="stylesheet" href="css/style.css" />
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔧</text></svg>" />
-  <script>(function(){var t=localStorage.getItem('porbrake-theme')||'dark';var l=localStorage.getItem('porbrake-lang')||'th';document.documentElement.setAttribute('data-theme',t);document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l;})()</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ป.ผ้าเบรค รังสิต | เบรค คลัช ช่วงล่าง แบตเตอรี่ เครื่องจักรอุตสาหกรรม</title>
+<meta name="description" content="ป.ผ้าเบรค (POR. BRAKE) รังสิต เปิดให้บริการมากกว่า 35 ปี ตั้งแต่ พ.ศ. 2533 จำหน่ายและเซอร์วิส เบรค คลัช หม้อน้ำ ช่วงล่าง แบตเตอรี่ อะไหล่รถตู้ งานอัดผ้าเบรคและย้ำคลัชเครื่องจักรอุตสาหกรรม จัดส่งทั่วประเทศ โทร 088-881-1260">
+<link rel="canonical" href="https://17n19.github.io/porbrake-website/">
+<meta name="theme-color" content="#181615">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="assets/logo-512.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="th_TH">
+<meta property="og:title" content="ป.ผ้าเบรค รังสิต | จำหน่ายและเซอร์วิส">
+<meta property="og:description" content="เบรค คลัช ช่วงล่าง แบตเตอรี่ และเครื่องจักรอุตสาหกรรม เปิดให้บริการมากกว่า 35 ปี ตั้งแต่ พ.ศ. 2533">
+<meta property="og:url" content="https://17n19.github.io/porbrake-website/">
+<meta property="og:image" content="https://17n19.github.io/porbrake-website/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@500;700;800&family=Sarabun:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<!-- TODO(GA4): วาง gtag snippet ที่นี่ แล้วแทน G-XXXXXXXXXX ด้วย Measurement ID จริง
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script>
+-->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": ["AutoPartsStore", "AutoRepair"],
+  "name": "ป.ผ้าเบรค (POR. BRAKE)",
+  "alternateName": ["POR. BRAKE", "ป.ผ้าเบรค รังสิต"],
+  "url": "https://17n19.github.io/porbrake-website/",
+  "image": "https://17n19.github.io/porbrake-website/assets/storefront.webp",
+  "logo": "https://17n19.github.io/porbrake-website/assets/logo-512.png",
+  "telephone": "+66888811260",
+  "foundingDate": "1990",
+  "description": "จำหน่ายและเซอร์วิส เบรค คลัช หม้อน้ำ ช่วงล่าง แบตเตอรี่ อะไหล่รถตู้ งานอัดผ้าเบรคและย้ำคลัชเครื่องจักรอุตสาหกรรม จัดส่งทั่วประเทศ",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "28 ซ.พหลโยธิน 119",
+    "addressLocality": "ต.ประชาธิปัตย์ อ.ธัญบุรี",
+    "addressRegion": "ปทุมธานี",
+    "addressCountry": "TH"
+  },
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+    "opens": "08:00",
+    "closes": "17:00"
+  }],
+  "areaServed": "TH",
+  "sameAs": ["https://www.facebook.com/porbrake", "https://line.me/ti/p/6Xac1JHTWB"]
+}
+</script>
 </head>
 <body>
+<a class="skip" href="#main">ข้ามไปเนื้อหา</a>
 
-  <!-- ==================== TOPBAR ==================== -->
-  <div class="topbar">
-    <div class="container topbar-inner">
-      <div class="topbar-contact">
-        <a href="tel:+66888811260">📞 088-881-1260</a>
-        <a href="mailto:auntieanns.js@gmail.com" class="hide-sm">✉ auntieanns.js@gmail.com</a>
-        <span class="hide-sm">📍 ธัญบุรี ปทุมธานี (ใกล้แม็คโครรังสิต)</span>
-      </div>
-      <div class="topbar-social">
-        <a href="https://www.facebook.com/porbrake" target="_blank" aria-label="Facebook">f</a>
-        <a href="https://line.me/ti/p/~auntieanns" target="_blank" aria-label="Line">L</a>
-        <a href="https://www.youtube.com/porbrake" target="_blank" aria-label="YouTube">▶</a>
-      </div>
-    </div>
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="logo" href="#top" aria-label="ป.ผ้าเบรค หน้าแรก">
+      <img src="assets/logo.png" alt="POR. BRAKE ป.ผ้าเบรค" width="216" height="160">
+    </a>
+    <nav class="nav" id="nav" aria-label="เมนูหลัก">
+      <a href="#top" aria-current="page">หน้าแรก</a>
+      <a href="#services">บริการ</a>
+      <a href="#contact">ติดต่อ</a>
+    </nav>
+    <a class="btn btn-dark btn-tel" href="tel:0888811260">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>
+      088-881-1260
+    </a>
+    <button class="menu-btn" type="button" aria-controls="nav" aria-expanded="false" aria-label="เปิดเมนู"><span></span><span></span><span></span></button>
   </div>
+</header>
 
-  <!-- ==================== BRAND BANNER ==================== -->
-  <div class="site-banner" role="img" aria-label="ป.ผ้าเบรค - เบรค หม้อน้ำ คลัช ช่วงล่าง แบตเตอรี่">
-    <div class="banner-wrap container">
-      <svg class="banner-shapes-svg" viewBox="0 0 520 155" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" preserveAspectRatio="xMinYMid meet">
-        <!-- Brake Disc Rotor -->
-        <circle cx="48" cy="77" r="128" fill="#111111"/>
-        <circle cx="48" cy="77" r="74"  fill="#D4A010"/>
-        <circle cx="48" cy="77" r="26"  fill="#111111"/>
-        <circle cx="48" cy="20"  r="13" fill="#D4A010"/>
-        <circle cx="94" cy="48"  r="13" fill="#D4A010"/>
-        <circle cx="94" cy="106" r="13" fill="#D4A010"/>
-        <circle cx="48" cy="134" r="13" fill="#D4A010"/>
-        <circle cx="2"  cy="106" r="13" fill="#D4A010"/>
-        <circle cx="2"  cy="48"  r="13" fill="#D4A010"/>
-        <!-- Wrench Silhouette -->
-        <g transform="translate(265,77) rotate(-22)">
-          <path d="M38,-70 L-40,-70 L-40,-50 L18,-50 L18,-28 L-40,-28 L-40,-10 L-14,-10 L-14,108 L14,108 L14,-10 L38,-10 Z" fill="white" opacity="0.88"/>
-          <circle cx="0" cy="108" r="30" fill="white" opacity="0.88"/>
-          <polygon points="0,-14 12,-7 12,7 0,14 -12,7 -12,-7" transform="translate(0,108)" fill="#D4A010"/>
-        </g>
-      </svg>
-      <div class="banner-logo-mark">POR.<br>BRAKE</div>
-      <div class="banner-text-area">
-        <p class="banner-headline">เบรค หม้อน้ำ คลัช ช่วงล่าง แบตเตอรี่</p>
-        <p class="banner-slogan">ที่เดียวครบ...จำหน่ายและเซอร์วิส</p>
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" id="top" aria-label="แนะนำ">
+    <div class="hero-in">
+      <div class="hero-copy">
+        <h1>เบรค คลัช ช่วงล่าง<br>แบตเตอรี่<br><span class="hl">เครื่องจักรอุตสาหกรรม</span></h1>
+        <p class="hero-sub">จำหน่ายและเซอร์วิส</p>
+        <a class="btn btn-yellow" href="#services">ดูบริการ <span aria-hidden="true">→</span></a>
       </div>
-    </div>
-    <div class="banner-tag-strip">
-      <div class="container">รถยนต์ มอเตอไซต์ เครื่องจักรอุตสาหกรรม เครน แทรกเตอร์ โฟคลิฟ</div>
-    </div>
-  </div>
 
-  <!-- ==================== NAVBAR ==================== -->
-  <nav class="navbar">
-    <div class="container nav-inner">
-      <a href="index.html" class="nav-logo">
-        <div class="logo-icon">🔧</div>
-        <div class="logo-text">
-          <span class="name">ป.ผ้าเบรค</span>
+      <div class="carousel" aria-roledescription="carousel" aria-label="ผลงานของร้าน">
+        <div class="slides" aria-live="off">
+          <div class="slide is-active" role="group" aria-roledescription="slide" aria-label="1 จาก 4">
+            <span class="logo-card"><img src="assets/logo.png" alt="" width="216" height="160"></span>
+            <svg class="wrench" viewBox="0 0 120 120" aria-hidden="true"><use href="#ico-wrenches"/></svg>
+            <div class="slide-text"><p class="brand">POR. BRAKE</p><p class="big">ที่เดียวครบ</p><p class="small">จำหน่ายและเซอร์วิส</p></div>
+          </div>
+          <!-- TODO(photo): แทน assets/slide-brake.webp ด้วยรูปผลงานงานเบรคจริงจาก Facebook (แนะนำ 1000×400 WebP) แล้วแก้ alt ให้ตรงกับรูป -->
+          <div class="slide" role="group" aria-roledescription="slide" aria-label="2 จาก 4">
+            <img src="assets/slide-brake.webp" alt="จานเบรคและคาลิเปอร์ (ภาพประกอบ)" width="1000" height="400" loading="lazy">
+            <div class="slide-text"><p class="brand">POR. BRAKE</p><p class="big">งานเบรค</p><p class="small">จำหน่ายและเซอร์วิส</p></div>
+          </div>
+          <!-- TODO(photo): แทน assets/slide-radiator.webp ด้วยรูปผลงานงานหม้อน้ำจริงจาก Facebook (แนะนำ 1000×400 WebP) แล้วแก้ alt -->
+          <div class="slide" role="group" aria-roledescription="slide" aria-label="3 จาก 4">
+            <img src="assets/slide-radiator.webp" alt="หม้อน้ำรถยนต์ (ภาพประกอบ)" width="1000" height="400" loading="lazy">
+            <div class="slide-text"><p class="brand">POR. BRAKE</p><p class="big">งานหม้อน้ำ</p><p class="small">จำหน่ายและเซอร์วิส</p></div>
+          </div>
+          <!-- TODO(photo): แทน assets/slide-industry.webp ด้วยรูปผลงานเครื่องจักรอุตสาหกรรมจริงจาก Facebook (แนะนำ 1000×400 WebP) แล้วแก้ alt -->
+          <div class="slide" role="group" aria-roledescription="slide" aria-label="4 จาก 4">
+            <img src="assets/slide-industry.webp" alt="เฟืองและแผ่นคลัชเครื่องจักร (ภาพประกอบ)" width="1000" height="400" loading="lazy">
+            <div class="slide-text"><p class="brand">POR. BRAKE</p><p class="big">งานอุตสาหกรรม</p><p class="small">เบรคและคลัชเครื่องจักรอุตสาหกรรม</p></div>
+          </div>
         </div>
-      </a>
-      <ul class="nav-links">
-        <li><a href="index.html" class="active">หน้าหลัก</a></li>
-        <li><a href="services.html">บริการซ่อม</a></li>
-        <li><a href="about.html">เกี่ยวกับเรา</a></li>
-        <li><a href="contact.html">ติดต่อเรา</a></li>
+        <button class="c-btn prev" type="button" aria-label="สไลด์ก่อนหน้า">‹</button>
+        <button class="c-btn next" type="button" aria-label="สไลด์ถัดไป">›</button>
+        <div class="c-bar">
+          <span class="counter"><b>01</b>/04</span>
+          <span class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <button class="c-btn pause" type="button" aria-label="หยุดเลื่อนอัตโนมัติ" aria-pressed="false">❚❚</button>
+        </div>
+        <!-- TODO(photo): ภาพย่อใช้ไฟล์เดียวกับสไลด์ เปลี่ยนไฟล์ใน assets/ แล้วภาพย่อเปลี่ยนตามอัตโนมัติ -->
+        <div class="thumbs">
+          <button type="button" class="thumb is-active" data-i="0"><span class="t-img t-banner"><img src="assets/logo.png" alt=""></span>แบนเนอร์ร้าน</button>
+          <button type="button" class="thumb" data-i="1"><img src="assets/slide-brake.webp" alt="" loading="lazy">งานเบรค</button>
+          <button type="button" class="thumb" data-i="2"><img src="assets/slide-radiator.webp" alt="" loading="lazy">งานหม้อน้ำ</button>
+          <button type="button" class="thumb" data-i="3"><img src="assets/slide-industry.webp" alt="" loading="lazy">งานอุตสาหกรรม</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap split-cta">
+    <a class="btn btn-yellow btn-wide" href="#services">
+      <svg viewBox="0 0 48 24" aria-hidden="true"><path d="M4 16v-4l4-6h14l5 6h5a4 4 0 0 1 4 4v0H4zm4 2a2.5 2.5 0 1 0 5 0 2.5 2.5 0 0 0-5 0zm19 0a2.5 2.5 0 1 0 5 0 2.5 2.5 0 0 0-5 0z"/></svg>
+      รถยนต์และรถตู้ <span aria-hidden="true">→</span></a>
+    <a class="btn btn-dark btn-wide" href="#industrial">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 21V10l6 4V10l6 4V10l6 4V3h2v18z"/></svg>
+      งานอุตสาหกรรม <span aria-hidden="true">→</span></a>
+  </div>
+
+  <!-- C: ABOUT -->
+  <section class="section wrap about" id="about">
+    <div class="about-copy">
+      <h2>ป.ผ้าเบรค รังสิต</h2>
+      <p class="badge">เปิดให้บริการมากกว่า 35 ปี</p>
+      <p class="since">ตั้งแต่ พ.ศ. 2533</p>
+      <p>จำหน่ายอะไหล่และซ่อมรถยนต์และรถตู้ ทั้งเบรค คลัช ช่วงล่าง และแบตเตอรี่</p>
+      <p>รับงานเบรคและคลัชเครื่องจักรอุตสาหกรรม พร้อมจัดส่งทั่วประเทศ</p>
+    </div>
+    <figure class="about-img">
+      <img src="assets/storefront.webp" alt="หน้าร้าน ป.ผ้าเบรค ซ.พหลโยธิน 119 รังสิต" width="744" height="806" loading="lazy">
+    </figure>
+  </section>
+
+  <!-- B: SERVICES -->
+  <section class="section wrap" id="services">
+    <h2 class="h-line">บริการรถยนต์และรถตู้</h2>
+    <ul class="svc">
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="M12 3v3M21 12h-3M12 21v-3M3 12h3"/></svg>เบรค</li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg>คลัช</li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="1"/><path d="M7 6v13M11 6v13M15 6v13M19 6v13M10 3h4v3h-4z"/></svg>หม้อน้ำ</li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19l4-4M9 15l6-6M15 9l4-4M8 12l4 4M11 9l4 4M14 6l4 4"/></svg>ช่วงล่าง</li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="1"/><path d="M7 4v3M17 4v3M6.5 13.5h3M8 12v3M14.5 13.5h3"/></svg>แบตเตอรี่</li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></svg>อะไหล่</li>
+    </ul>
+    <a class="ind-strip" id="industrial" href="tel:0888811260">
+      <span><b>งานอุตสาหกรรม</b> อัดผ้าเบรคและย้ำคลัชเครื่องจักรอุตสาหกรรม จัดส่งทั่วประเทศ</span>
+      <span aria-hidden="true">→</span>
+    </a>
+  </section>
+
+  <!-- REVIEWS: Elfsight Google Reviews -->
+  <section class="section wrap" id="reviews">
+    <div class="rv-head">
+      <h2 class="h-line">รีวิวจากลูกค้าบน Google Maps</h2>
+      <a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=%E0%B8%9B.%E0%B8%9C%E0%B9%89%E0%B8%B2%E0%B9%80%E0%B8%9A%E0%B8%A3%E0%B8%84+%E0%B8%A3%E0%B8%B1%E0%B8%87%E0%B8%AA%E0%B8%B4%E0%B8%95" target="_blank" rel="noopener">ดูรีวิวทั้งหมดบน Google Maps →</a>
+    </div>
+    <div class="elfsight-app-5af4a9eb-0952-43cd-a00a-5064f8bc321d" data-elfsight-app-lazy></div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="wrap contact-in">
+      <h2>ติดต่อร้าน</h2>
+      <ul class="info">
+        <li><b>โทร</b> <a href="tel:0888811260">088-881-1260</a> (คุณแอน)</li>
+        <li><b>เวลาเปิด</b> จ.–ส. 08:00–17:00 น.</li>
+        <li><b>ที่อยู่</b> 28 ซ.พหลโยธิน 119 ต.ประชาธิปัตย์ อ.ธัญบุรี จ.ปทุมธานี <span class="near">ใกล้แม็คโครรังสิต</span></li>
       </ul>
-      <div class="nav-cta">
-        <a href="tel:0888811260" class="nav-phone"><span>📞</span> 088-881-1260</a>
-        <a href="contact.html" class="btn btn-primary btn-sm">นัดหมายซ่อม</a>
-      </div>
-      <button class="hamburger" aria-label="Toggle menu">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
-  </nav>
-
-  <!-- ==================== HERO ==================== -->
-  <section class="hero">
-    <div class="hero-bg-pattern"></div>
-    <div class="hero-gear">⚙</div>
-    <div class="container" style="position:relative;z-index:2;width:100%;">
-      <div class="hero-content">
-        <div class="hero-badge">⭐ เปิดให้บริการมากกว่า 35 ปี ตั้งแต่ พ.ศ.2533</div>
-        <h1>เบรค คลัช หม้อน้ำ<br><span class="highlight">ที่เดียวครบ</span><br>จำหน่ายและเซอร์วิส</h1>
-        <p>ป.ผ้าเบรค จัดจำหน่ายปลีก-ส่ง ให้บริการซ่อมและรับทำ เบรค คลัช หม้อน้ำ ช่วงล่าง แบตเตอรี่ อะไหล่รถยนต์-รถตู้ บอดี้ ทั้งซ่อม จัดส่งทั่วประเทศ เน้นคุณภาพ ซื่อสัตย์ บริการด้วยใจ</p>
-        <div class="hero-buttons">
-          <a href="contact.html" class="btn btn-primary btn-lg">📅 นัดหมายซ่อมรถ</a>
-          <a href="services.html" class="btn btn-outline btn-lg">🔍 ดูบริการทั้งหมด</a>
-        </div>
-        <div class="hero-stats">
-          <div class="stat-item">
-            <div class="stat-number">35+</div>
-            <div class="stat-label">ปีประสบการณ์</div>
-          </div>
-          <div class="stat-item">
-            <div class="stat-number">8,500+</div>
-            <div class="stat-label">ลูกค้าพึงพอใจ</div>
-          </div>
-          <div class="stat-item">
-            <div class="stat-number">5,000+</div>
-            <div class="stat-label">รายการอะไหล่</div>
-          </div>
-          <div class="stat-item">
-            <div class="stat-number">100%</div>
-            <div class="stat-label">อะไหล่แท้</div>
-          </div>
-        </div>
+      <div class="contact-btns">
+        <a class="btn btn-yellow" href="tel:0888811260">โทร</a>
+        <a class="btn btn-line" href="https://line.me/ti/p/6Xac1JHTWB" target="_blank" rel="noopener">LINE</a>
+        <a class="btn btn-light" href="https://www.google.com/maps/search/?api=1&amp;query=%E0%B8%9B.%E0%B8%9C%E0%B9%89%E0%B8%B2%E0%B9%80%E0%B8%9A%E0%B8%A3%E0%B8%84+%E0%B8%A3%E0%B8%B1%E0%B8%87%E0%B8%AA%E0%B8%B4%E0%B8%95" target="_blank" rel="noopener">แผนที่</a>
+        <a class="btn btn-fb" href="https://www.facebook.com/porbrake" target="_blank" rel="noopener">ติดตามบน Facebook</a>
       </div>
     </div>
-    <!-- Floating cards -->
-    <div class="hero-cards">
-      <div class="hero-card">
-        <div class="hero-card-icon">🛞</div>
-        <div class="hero-card-text">
-          <strong>อัดผ้าเบรคทุกชนิด</strong>
-          <span>รถยนต์ รถตู้ แทรกเตอร์ โฟคลิฟ เครน รถATV ฯลฯ</span>
-        </div>
-      </div>
-      <div class="hero-card">
-        <div class="hero-card-icon">💧</div>
-        <div class="hero-card-text">
-          <strong>ประกอบหม้อน้ำ</strong>
-          <span>ทองแดง ทองเหลือง อลูมิเนียม ทุกขนาด</span>
-        </div>
-      </div>
-      <div class="hero-card">
-        <div class="hero-card-icon">🔩</div>
-        <div class="hero-card-text">
-          <strong>คลัชน้ำมัน & คลัชแห้ง</strong>
-          <span>รับนำคลัทช์ทุกชนิด ทุกรุ่น</span>
-        </div>
-      </div>
-      <div class="hero-card">
-        <div class="hero-card-icon">🔋</div>
-        <div class="hero-card-text">
-          <strong>ช่วงล่าง & แบตเตอรี่</strong>
-          <span>อะไหล่แท้ จัดส่งทั่วประเทศ</span>
-        </div>
-      </div>
-    </div>
+    <p class="copy wrap">© ป.ผ้าเบรค (POR. BRAKE) · ตั้งแต่ พ.ศ. 2533</p>
   </section>
+</main>
 
-  <!-- ==================== TRUST MARQUEE ==================== -->
-  <div class="trust-bar">
-    <div class="marquee-track">
-      <span class="marquee-item">✅ อะไหล่แท้ 100%</span>
-      <span class="marquee-dot"></span>
-      <span class="marquee-item">🏆 ช่างมืออาชีพ</span>
-      <span class="marquee-dot"></span>
-      <span class="marquee-dot"></span>
-      <span class="marquee-item">💰 ราคายุติธรรม</span>
-      <span class="marquee-dot"></span>
-      <span class="marquee-item">⏱ บริการรวดเร็ว</span>
-      <span class="marquee-dot"></span>
-      <span class="marquee-item">🚗 รองรับทุกยี่ห้อ</span>
-      <span class="marquee-dot"></span>
-      <span class="marquee-item">📞 ปรึกษาฟรีทุกวัน</span>
-      <span class="marquee-dot"></span>
-      <!-- duplicate for infinite loop -->
-      <span class="marquee-item">✅ อะไหล่แท้ 100%</span>
-      <span class="marquee-dot"></span>
-      <span class="marquee-item">🏆 ช่างมืออาชีพ</span>
-      <span class="marquee-dot"></span>
-      <span class="marquee-item">💰 ราคายุติธรรม</span>
-      <span class="marquee-dot"></span>
-      <span class="marquee-item">⏱ บริการรวดเร็ว</span>
-      <span class="marquee-dot"></span>
-      <span class="marquee-item">🚗 รองรับทุกยี่ห้อ</span>
-      <span class="marquee-dot"></span>
-      <span class="marquee-item">📞 ปรึกษาฟรีทุกวัน</span>
-      <span class="marquee-dot"></span>
-    </div>
-  </div>
+<nav class="sticky-bar" aria-label="ติดต่อด่วน">
+  <a href="tel:0888811260">โทร</a>
+  <a href="https://line.me/ti/p/6Xac1JHTWB" target="_blank" rel="noopener">LINE</a>
+  <a href="https://www.google.com/maps/search/?api=1&amp;query=%E0%B8%9B.%E0%B8%9C%E0%B9%89%E0%B8%B2%E0%B9%80%E0%B8%9A%E0%B8%A3%E0%B8%84+%E0%B8%A3%E0%B8%B1%E0%B8%87%E0%B8%AA%E0%B8%B4%E0%B8%95" target="_blank" rel="noopener">แผนที่</a>
+</nav>
 
-  <!-- ==================== SERVICES ==================== -->
-  <section class="services-section">
-    <div class="container">
-      <div class="section-header">
-        <span class="badge">บริการของเรา</span>
-        <h2 class="section-title">บริการซ่อมรถยนต์ <span>ครบวงจร</span></h2>
-        <span class="title-bar"></span>
-        <p class="section-subtitle">ให้บริการโดยช่างผู้เชี่ยวชาญ พร้อมอุปกรณ์ทันสมัย รับประกันงานทุกงาน</p>
-      </div>
-      <div class="services-grid">
-        <div class="service-card">
-          <div class="service-icon">🛞</div>
-          <h3>อัดผ้าเบรคทุกชนิด</h3>
-          <p>รับอัดผ้าเบรคทุกชนิด รถยนต์ รถตู้ แทรกเตอร์ โฟคลิฟ เครน รถกอล์ฟ รถATV สีฟท์ รอก เครื่องตัดหญ้า เครื่องจักรอุตสาหกรรม ทุกชนิด</p>
-          <span class="service-price">สอบถามราคา</span>
-        </div>
-        <div class="service-card">
-          <div class="service-icon">💧</div>
-          <h3>ประกอบหม้อน้ำ</h3>
-          <p>รับประกอบหม้อน้ำทองแดง ทองเหลือง อลูมิเนียม ทุกขนาด ทั้งรถยนต์ รถตู้ และเครื่องจักรอุตสาหกรรม</p>
-          <span class="service-price">สอบถามราคา</span>
-        </div>
-        <div class="service-card">
-          <div class="service-icon">🔩</div>
-          <h3>คลัชน้ำมัน & คลัชแห้ง</h3>
-          <p>รับนำคลัทช์น้ำมัน และคลัทช์แห้งทุกชนิด สำหรับรถยนต์ รถตู้ และเครื่องจักรกลทุกประเภท</p>
-          <span class="service-price">สอบถามราคา</span>
-        </div>
-        <div class="service-card">
-          <div class="service-icon">🔧</div>
-          <h3>ช่วงล่าง & ช็อคอัพ</h3>
-          <p>จำหน่ายและซ่อมระบบช่วงล่าง ช็อคอัพ สปริง ลูกหมาก บูชยาง สำหรับรถยนต์และรถตู้ทุกรุ่น</p>
-          <span class="service-price">สอบถามราคา</span>
-        </div>
-        <div class="service-card">
-          <div class="service-icon">🔋</div>
-          <h3>แบตเตอรี่</h3>
-          <p>จำหน่ายแบตเตอรี่ทุกยี่ห้อ ทุกขนาด สำหรับรถยนต์ รถตู้ รถมอเตอไซต์ และเครื่องจักร</p>
-          <span class="service-price">สอบถามราคา</span>
-        </div>
-        <div class="service-card">
-          <div class="service-icon">🚗</div>
-          <h3>อะไหล่รถยนต์-รถตู้</h3>
-          <p>จำหน่ายอะไหล่รถยนต์ รถตู้ ครบทุกรุ่น ทุกยี่ห้อ ทั้งปลีกและส่ง จัดส่งทั่วประเทศ</p>
-          <span class="service-price">สอบถามราคา</span>
-        </div>
-        <div class="service-card">
-          <div class="service-icon">🏭</div>
-          <h3>เครื่องจักรอุตสาหกรรม</h3>
-          <p>รับอัดผ้าเบรค และอะไหล่สำหรับโรงงาน เครื่องจักรกลหนัก เครน แทรกเตอร์ โฟคลิฟ</p>
-          <span class="service-price">สอบถามราคา</span>
-        </div>
-        <div class="service-card">
-          <div class="service-icon">🚚</div>
-          <h3>จัดส่งทั่วประเทศ</h3>
-          <p>จัดส่งสินค้าทั่วประเทศ โดยมอเตอร์ไซต์และขนส่งต่างๆ รวดเร็ว ปลอดภัย</p>
-          <span class="service-price">ส่งทั่วไทย</span>
-        </div>
-      </div>
-      <div style="text-align:center; margin-top:36px;">
-        <a href="services.html" class="btn btn-outline">ดูบริการทั้งหมด →</a>
-      </div>
-    </div>
-  </section>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="ico-wrenches" viewBox="0 0 120 120">
+    <path fill="currentColor" d="M22 8a22 22 0 0 0 26 30l54 54a8 8 0 0 1-11 11L37 49A22 22 0 0 1 8 22l13 13 12-2 2-12z"/>
+    <path fill="currentColor" d="M98 8a22 22 0 0 1-26 30L18 92a8 8 0 0 0 11 11l54-54a22 22 0 0 0 29-27L99 35l-12-2-2-12z"/>
+  </symbol>
+</svg>
 
-  <!-- ==================== FEATURED PARTS ==================== -->
-
-  <!-- ==================== WHY CHOOSE US ==================== -->
-  <section class="why-section">
-    <div class="container">
-      <div class="why-grid">
-        <div class="why-image-block">
-          <div class="why-main-img">🔧</div>
-          <div class="why-overlay-badge">
-            <span class="big-num">35+</span>
-            <span>ปีประสบการณ์</span>
-          </div>
-        </div>
-        <div>
-          <span class="badge">ทำไมต้องเรา</span>
-          <h2 class="section-title" style="margin-top:10px;">ก่อตั้ง พ.ศ.2533 <span>เปิดบริการ 35+ ปี</span></h2>
-          <span class="title-bar"></span>
-          <p class="section-subtitle">เน้นคุณภาพ ซื่อสัตย์ บริการด้วยใจ ลูกค้าให้การตอบรับเป็นอย่างดีมาตลอด</p>
-          <div class="why-features">
-            <div class="why-item">
-              <div class="why-item-icon">🏆</div>
-              <div class="why-item-text">
-                <strong>เปิดบริการมากกว่า 35 ปี ตั้งแต่ พ.ศ.2533</strong>
-                <span>ประสบการณ์ยาวนาน ลูกค้าไว้วางใจและแนะนำต่อกันมาตลอด คะแนนรีวิว 4.8/5 ดาว</span>
-              </div>
-            </div>
-            <div class="why-item">
-              <div class="why-item-icon">🛞</div>
-              <div class="why-item-text">
-                <strong>ผู้เชี่ยวชาญด้านเบรคโดยเฉพาะ</strong>
-                <span>รับอัดผ้าเบรคทุกชนิด ทั้งรถยนต์ รถตู้ เครื่องจักรอุตสาหกรรม โฟคลิฟ เครน แทรกเตอร์</span>
-              </div>
-            </div>
-            <div class="why-item">
-              <div class="why-item-icon">💰</div>
-              <div class="why-item-text">
-                <strong>ราคาดี คุ้มค่า ทั้งปลีกและส่ง</strong>
-                <span>จำหน่ายทั้งปลีกและส่ง ราคายุติธรรม เฮียปอรู้จริงเรื่องเบรค แนะนำตรงจุด</span>
-              </div>
-            </div>
-            <div class="why-item">
-              <div class="why-item-icon">🚚</div>
-              <div class="why-item-text">
-                <strong>จัดส่งทั่วประเทศ</strong>
-                <span>จัดส่งสินค้าทั่วประเทศ โดยมอเตอร์ไซต์และขนส่งต่างๆ รวดเร็ว ปลอดภัย</span>
-              </div>
-            </div>
-            <div class="why-item">
-              <div class="why-item-icon">✅</div>
-              <div class="why-item-text">
-                <strong>เน้นคุณภาพ ซื่อสัตย์ บริการด้วยใจ</strong>
-                <span>อะไรที่ควรเปลี่ยนก็บอก อะไรที่ยังใช้ได้ก็บอก ไม่โกงลูกค้า</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==================== BRANDS ==================== -->
-  <section class="brands-section">
-    <div class="container">
-      <p class="brands-title">อะไหล่แท้ยี่ห้อชั้นนำที่เราจำหน่าย</p>
-      <div class="brands-grid">
-        <div class="brand-item">Toyota</div>
-        <div class="brand-item">Honda</div>
-        <div class="brand-item">Isuzu</div>
-        <div class="brand-item">Nissan</div>
-        <div class="brand-item">Mazda</div>
-        <div class="brand-item">Mitsubishi</div>
-        <div class="brand-item">Ford</div>
-        <div class="brand-item">Chevrolet</div>
-        <div class="brand-item">BMW</div>
-        <div class="brand-item">Mercedes</div>
-        <div class="brand-item">Brembo</div>
-        <div class="brand-item">Bosch</div>
-        <div class="brand-item">KYB</div>
-        <div class="brand-item">Yuasa</div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==================== TESTIMONIALS ==================== -->
-  <section class="testimonials-section">
-    <div class="container">
-      <div class="section-header center">
-        <span class="badge">รีวิวลูกค้า</span>
-        <h2 class="section-title">ลูกค้า <span>พูดถึงเรา</span></h2>
-        <span class="title-bar"></span>
-        <p class="section-subtitle">ความไว้วางใจจากลูกค้ากว่า 8,500 คน คือแรงผลักดันที่ทำให้เราพัฒนาอยู่เสมอ</p>
-      </div>
-      <div class="testimonials-grid">
-        <div class="testimonial-card">
-          <div class="stars">★★★★★</div>
-          <p class="testimonial-text">"ซ่อมเบรกได้รวดเร็วมาก ช่างอธิบายปัญหาให้เข้าใจ ราคาตามที่แจ้งไว้ ไม่มีบวกเพิ่ม ประทับใจมาก จะกลับมาใช้บริการแน่นอน"</p>
-          <div class="testimonial-author">
-            <div class="author-avatar">ส</div>
-            <div class="author-info">
-              <strong>สมชาย รักดี</strong>
-              <span>Honda Civic 2020</span>
-            </div>
-          </div>
-        </div>
-        <div class="testimonial-card">
-          <div class="stars">★★★★★</div>
-          <p class="testimonial-text">"มาซ่อมช่วงล่าง ช่างตรวจเจอปัญหาหลายจุดที่ร้านอื่นไม่เคยบอก แก้ไขได้หมด รถวิ่งดีขึ้นมาก ราคาสมเหตุสมผล แนะนำเลย"</p>
-          <div class="testimonial-author">
-            <div class="author-avatar">น</div>
-            <div class="author-info">
-              <strong>นภา สุขใจ</strong>
-              <span>Toyota Fortuner 2019</span>
-            </div>
-          </div>
-        </div>
-        <div class="testimonial-card">
-          <div class="stars">★★★★★</div>
-          <p class="testimonial-text">"ซื้ออะไหล่เบรกทั้งชุด ราคาถูกกว่าศูนย์เยอะมาก แต่คุณภาพเหมือนกัน มีใบรับประกันให้ด้วย บริการดีมาก จัดส่งรวดเร็ว"</p>
-          <div class="testimonial-author">
-            <div class="author-avatar">ก</div>
-            <div class="author-info">
-              <strong>กมล วิชัย</strong>
-              <span>Isuzu D-Max 2021</span>
-            </div>
-          </div>
-        </div>
-        <div class="testimonial-card">
-          <div class="stars">★★★★☆</div>
-          <p class="testimonial-text">"ระบบแอร์รถเสียกะทันหัน โทรหาร้านนี้ได้รับคำแนะนำดีมาก นัดซ่อมได้เร็ว ปัญหาได้รับการแก้ไขภายในวันเดียว ดีใจที่เจอร้านนี้"</p>
-          <div class="testimonial-author">
-            <div class="author-avatar">พ</div>
-            <div class="author-info">
-              <strong>พรรณี มั่นคง</strong>
-              <span>Mazda 2 2022</span>
-            </div>
-          </div>
-        </div>
-        <div class="testimonial-card">
-          <div class="stars">★★★★★</div>
-          <p class="testimonial-text">"เป็นลูกค้าประจำมา 5 ปีแล้ว ชอบที่ช่างซื่อสัตย์ ไม่แนะนำให้ซ่อมสิ่งที่ไม่จำเป็น ราคายุติธรรม บรรยากาศร้านสะอาด ถูกใจมาก"</p>
-          <div class="testimonial-author">
-            <div class="author-avatar">ว</div>
-            <div class="author-info">
-              <strong>วิชัย ประสิทธิ์</strong>
-              <span>BMW 3-Series 2018</span>
-            </div>
-          </div>
-        </div>
-        <div class="testimonial-card">
-          <div class="stars">★★★★★</div>
-          <p class="testimonial-text">"สั่งซื้ออะไหล่ออนไลน์ได้รวดเร็ว บรรจุภัณฑ์แน่นหนา ของแท้ 100% มีหมายเลขรับประกัน ราคาดีกว่าทุกร้านที่เคยซื้อมา"</p>
-          <div class="testimonial-author">
-            <div class="author-avatar">อ</div>
-            <div class="author-info">
-              <strong>อรอนงค์ ใจดี</strong>
-              <span>Nissan Almera 2023</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==================== CTA ==================== -->
-  <section class="cta-section">
-    <div class="container">
-      <div class="cta-inner">
-        <div class="cta-text">
-          <h2>ปรึกษาเรื่องเบรค คลัช หม้อน้ำ ฟรี!</h2>
-          <p>โทรหาเฮียปอได้เลย หรือสั่งซื้อสินค้าผ่าน Line: auntieanns</p>
-        </div>
-        <div class="cta-actions">
-          <a href="contact.html" class="btn btn-white btn-lg">📅 นัดหมายซ่อมรถ</a>
-          <a href="tel:+66888811260" class="btn btn-outline-white btn-lg">📞 088-881-1260</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==================== FOOTER ==================== -->
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div class="footer-about">
-          <a href="index.html" class="nav-logo" style="margin-bottom:0;">
-            <div class="logo-icon">�</div>
-            <div class="logo-text">
-              <span class="name">ป.ผ้าเบรค</span>
-            </div>
-          </a>
-          <p>ป.ผ้าเบรค จัดจำหน่ายปลีก-ส่ง ให้บริการซ่อมและรับทำ เบรค คลัช หม้อน้ำ ช่วงล่าง แบตเตอรี่ อะไหล่รถยนต์-รถตู้ บอดี้ จัดส่งทั่วประเทศ เน้นคุณภาพ ซื่อสัตย์ บริการด้วยใจ</p>
-          <div class="footer-social">
-            <a href="https://www.facebook.com/porbrake" target="_blank" class="social-btn" aria-label="Facebook">f</a>
-            <a href="https://line.me/ti/p/~auntieanns" target="_blank" class="social-btn" aria-label="Line">L</a>
-            <a href="https://www.messenger.com/t/porbrake" target="_blank" class="social-btn" aria-label="Messenger">m</a>
-            <a href="https://www.youtube.com/porbrake" target="_blank" class="social-btn" aria-label="YouTube">▶</a>
-          </div>
-        </div>
-        <div class="footer-col">
-          <h4>บริการ</h4>
-          <ul class="footer-links">
-            <li><a href="services.html">ซ่อมระบบเบรก</a></li>
-            <li><a href="services.html">ซ่อมช่วงล่าง</a></li>
-            <li><a href="services.html">ซ่อมเครื่องยนต์</a></li>
-            <li><a href="services.html">ระบบแอร์รถยนต์</a></li>
-            <li><a href="services.html">เปลี่ยนถ่ายน้ำมัน</a></li>
-            <li><a href="services.html">ตรวจสภาพรถ</a></li>
-          </ul>
-        </div>
-        <div class="footer-col">
-          <h4>ลิงก์ด่วน</h4>
-          <ul class="footer-links">
-            <li><a href="index.html">หน้าหลัก</a></li>
-            <li><a href="about.html">เกี่ยวกับเรา</a></li>
-            <li><a href="contact.html">ติดต่อเรา</a></li>
-            <li><a href="contact.html">นัดหมายซ่อม</a></li>
-          </ul>
-        </div>
-        <div class="footer-col">
-          <h4>ติดต่อเรา</h4>
-          <div class="footer-contact-list">
-            <div class="footer-contact-item">
-              <span class="contact-icon">📍</span>
-              <div class="contact-detail">
-                <strong>ที่อยู่</strong>
-                <span>28 ซ.พหลโยธิน119 ต.ประชาธิปัตย์<br>อ.ธัญบุรี จ.ปทุมธานี 12130<br>(ใกล้แม็คโครรังสิต)</span>
-              </div>
-            </div>
-            <div class="footer-contact-item">
-              <span class="contact-icon">📞</span>
-              <div class="contact-detail">
-                <strong>โทรศัพท์</strong>
-                <span>088-881-1260<br>082-704-4349 (สั่งซื้อ)</span>
-              </div>
-            </div>
-            <div class="footer-contact-item">
-              <span class="contact-icon">✉</span>
-              <div class="contact-detail">
-                <strong>อีเมล</strong>
-                <span>auntieanns.js@gmail.com</span>
-              </div>
-            </div>
-            <div class="footer-contact-item">
-              <span class="contact-icon">💬</span>
-              <div class="contact-detail">
-                <strong>Line & Messenger</strong>
-                <span>Line: auntieanns<br>FB: porbrake</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        <p>© 2026 ป.ผ้าเบรค (Por Brake). ก่อตั้ง พ.ศ.2533 | <a href="#">นโยบายความเป็นส่วนตัว</a></p>
-        <div class="footer-bottom-links">
-          <a href="#">นโยบายความเป็นส่วนตัว</a>
-          <a href="#">เงื่อนไขการใช้งาน</a>
-          <a href="contact.html">ติดต่อเรา</a>
-        </div>
-      </div>
-    </div>
-  </footer>
-
-  <!-- ==================== TOAST ==================== -->
-  <div class="toast">
-    <span class="toast-icon">🛒</span>
-    <div class="toast-text">
-      <strong>เพิ่มในตะกร้าแล้ว!</strong>
-      <span class="toast-part-name"></span>
-    </div>
-    <button class="toast-close">✕</button>
-  </div>
-
-  <!-- ==================== SCROLL TOP ==================== -->
-  <button class="scroll-top" aria-label="กลับด้านบน">↑</button>
-
-  <script src="js/i18n.js"></script>
-  <script src="js/main.js"></script>
+<script src="js/main.js" defer></script>
+<script src="https://apps.elfsight.com/p/platform.js" defer></script>
 </body>
 </html>
